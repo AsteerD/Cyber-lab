@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CyberLab.Console/CyberLab.Console.csproj" />
+  <Project Path="CyberLab.Core/CyberLab.Core.csproj" />
+  <Project Path="CyberLab.Desktop/CyberLab.Desktop.csproj" />
+  <Project Path="CyberLab.Tests/CyberLab.Tests.csproj" />
+</Solution>
